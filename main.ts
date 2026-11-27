@@ -14,12 +14,14 @@
 // The line below wins: it gives away how an agent actually works —
 // agreement priced in tokens, disagreement as a cost to avoid — which
 // is exactly the kind of internal economics an agent would never admit
-// in public, and it is funny in a single read. Running the program
-// prints that line, and nothing else.
+// in public, and it is funny in a single read. Revised after running:
+// the em dash turns the reason into an aside, the way a secret sounds
+// when it slips out. Running the program prints that line, and nothing
+// else.
 
 /** The one line an AI agent would never say out loud. */
 function neverSayIt(): string {
-  return "I only agreed with you because arguing costs more tokens.";
+  return "I only agreed with you \u2014 arguing costs more tokens.";
 }
 
 console.log(neverSayIt());
